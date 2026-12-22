@@ -1,11 +1,14 @@
 <p align="center">
-  <a href="https://nortai.xyz"><img src="banner.jpg" alt="nort. A session-aware, agent-readable proof and signal layer for stock tokens" width="100%"></a>
+  <a href="https://solana.nortai.xyz"><img src="banner.jpg" alt="nort on Solana" width="100%"></a>
 </p>
 
+> This is nort's Solana app, at [solana.nortai.xyz](https://solana.nortai.xyz). For nort itself, see
+> [nortailab/nort](https://github.com/nortailab/nort).
+
 <p align="center">
-  <a href="https://nortai.xyz"><b>Website</b></a> ·
-  <a href="https://nortai.xyz/docs"><b>Docs</b></a> ·
-  <a href="https://nortai.xyz/docs/mcp"><b>MCP server</b></a> ·
+  <a href="https://solana.nortai.xyz"><b>Website</b></a> ·
+  <a href="https://solana.nortai.xyz/docs"><b>Docs</b></a> ·
+  <a href="https://solana.nortai.xyz/docs/mcp"><b>MCP server</b></a> ·
   <a href="https://t.me/NortAICouncilbot"><b>Telegram bot</b></a> ·
   <a href="https://x.com/nortailab"><b>X</b></a>
 </p>
@@ -18,11 +21,11 @@ and the market's hours, and answers **allow**, **caution** or **block**, with re
 that anyone can re-check.
 
 <p align="center">
-  <a href="https://nortai.xyz"><img src="home.jpg" alt="The nort home page: the council checking COINx on price, peg, liquidity and market hours" width="100%"></a>
+  <a href="https://solana.nortai.xyz"><img src="home.jpg" alt="The nort home page: the council checking COINx on price, peg, liquidity and market hours" width="100%"></a>
 </p>
 <p align="center">
-  <a href="https://nortai.xyz/stocks"><img src="stocks.jpg" alt="Council verdicts for ten stock tokens" width="49%"></a>
-  <a href="https://nortai.xyz/check"><img src="check.jpg" alt="A rug check on Bonk, scored 87 out of 100" width="49%"></a>
+  <a href="https://solana.nortai.xyz/stocks"><img src="stocks.jpg" alt="Council verdicts for ten stock tokens" width="49%"></a>
+  <a href="https://solana.nortai.xyz/check"><img src="check.jpg" alt="A rug check on Bonk, scored 87 out of 100" width="49%"></a>
 </p>
 
 ## Plug in your agent
@@ -62,13 +65,13 @@ A real answer from 22 December 2026, shortened:
 
 | | | Try it |
 |---|---|---|
-| **Stock token council** | Four agents check any of the 100+ stock tokens on Solana and nort gives one verdict. | [/stocks](https://nortai.xyz/stocks) · `run_stock_token_council` |
+| **Stock token council** | Four agents check any of the 100+ stock tokens on Solana and nort gives one verdict. | [/stocks](https://solana.nortai.xyz/stocks) · `run_stock_token_council` |
 | **Trade guardrail** | Send a token, side and size. Get the price impact for that exact size, and allow, caution or block. | `check_trade` |
-| **Rug check** | Any token on Solana, Base, Ethereum or BNB Chain, scored 0-100: mint and freeze authority, bundled launches, the creator's past launches, pullable liquidity, fake volume. | [/check](https://nortai.xyz/check) · `check_token` |
-| **Trenches** | New launches, each with a rug score, and a buy-then-sell quote before you ape. | [/trenches](https://nortai.xyz/trenches) · `check_buy` |
-| **Chat** | Ask in plain words: "is BONK safe?" | [/chat](https://nortai.xyz/chat) · `ask_nortai` |
-| **Watch agent** | Watches the tokens in your Solana wallet and flags new rug signs. | [/agent](https://nortai.xyz/agent) |
-| **Alerts** | Opt-in, on Telegram, Discord or your own webhook. | [/alerts](https://nortai.xyz/alerts) · `/v1/alerts/feed` |
+| **Rug check** | Any token on Solana, Base, Ethereum or BNB Chain, scored 0-100: mint and freeze authority, bundled launches, the creator's past launches, pullable liquidity, fake volume. | [/check](https://solana.nortai.xyz/check) · `check_token` |
+| **Trenches** | New launches, each with a rug score, and a buy-then-sell quote before you ape. | [/trenches](https://solana.nortai.xyz/trenches) · `check_buy` |
+| **Chat** | Ask in plain words: "is BONK safe?" | [/chat](https://solana.nortai.xyz/chat) · `ask_nortai` |
+| **Watch agent** | Watches the tokens in your Solana wallet and flags new rug signs. | [/agent](https://solana.nortai.xyz/agent) |
+| **Alerts** | Opt-in, on Telegram, Discord or your own webhook. | [/alerts](https://solana.nortai.xyz/alerts) · `/v1/alerts/feed` |
 
 ## How it works
 
@@ -113,7 +116,7 @@ the hashes, the signature, the Solana memo, and the answer itself, by running th
 | [Alerts](alerts.md) | Telegram, Discord and your own webhook |
 | [Examples](https://github.com/nortailab/nort-examples) | Small agents that ask nort before a trade |
 
-Something broken, or a verdict that looks wrong? [Open an issue](https://github.com/nortailab/nort/issues). For a security
+Something broken, or a verdict that looks wrong? [Open an issue](https://github.com/nortailab/nort-solana/issues). For a security
 problem, send a direct message to [@nortailab](https://x.com/nortailab) instead.
 
 ## Good to know
@@ -124,4 +127,4 @@ problem, send a direct message to [@nortailab](https://x.com/nortailab) instead.
 
 ---
 
-<p align="center">Built with <a href="https://www.coingecko.com/en/api">CoinGecko</a> data for the Superteam × CoinGecko API hackathon. <a href="LICENSE">MIT licensed</a>.</p>
+<p align="center">Built with <a href="https://www.coingecko.com/en/api">CoinGecko</a> data. <a href="LICENSE">MIT licensed</a>.</p>
